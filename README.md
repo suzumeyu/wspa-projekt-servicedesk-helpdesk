@@ -5,7 +5,7 @@
 
 | | |
 |---|---|
-| **Temat** | nr [__] z listy tematów: [pełna nazwa tematu] |
+| **Temat** | nr [5] z listy tematów: [System Obsługi Zgłoszeń Serwisowych i Reklamacji (Helpdesk / Service Desk)] |
 | **Klient (Zamawiający)** | [organizacja z opisu tematu] — w roli Zamawiającego: prowadzący zajęcia |
 | **Grupa zajęciowa** | [G1 / G2] |
 | **Bieżąca wersja** | [v0.1 / v0.5 / v0.9 / v1.0] — patrz [Releases](../../releases) |
